@@ -1,3 +1,636 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* =========================
+   TABEL PRODUK
+========================= */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+    padding: 0 22px 20px;
+}
+
+.product-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* HEADER */
+.product-table thead th {
+    background: #34445b;
+    color: white;
+    padding: 16px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Sudut header */
+.product-table thead th:first-child {
+    border-top-left-radius: 12px;
+}
+
+.product-table thead th:last-child {
+    border-top-right-radius: 12px;
+}
+
+/* ISI TABEL */
+.product-table tbody td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #111827;
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+/* Jarak antar baris */
+.product-table tbody tr {
+    height: 68px;
+}
+
+.product-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* SKU */
+.product-table .sku {
+    color: #2929d8;
+    font-weight: 600;
+}
+
+/* HARGA */
+.price {
+    display: inline-block;
+    background: #d1fae5;
+    color: #059669;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* STOK */
+.stock {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 34px;
+    padding: 0 10px;
+    background: #10b981;
+    color: white;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+/* AKSI */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.btn-edit,
+.btn-delete {
+    border: none;
+    padding: 9px 14px;
+    border-radius: 7px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-edit {
+    background: #3b82f6;
+}
+
+.btn-edit:hover {
+    background: #2563eb;
+}
+
+.btn-delete {
+    background: #e11d48;
+}
+
+.btn-delete:hover {
+    background: #be123c;
+}
+
+/* =========================================================
+   POS / KASIR PREMIUM
+========================================================= */
+
+/* BACKGROUND KASIR */
+.pos-page {
+    background:
+        radial-gradient(circle at 10% 10%, rgba(99, 102, 241, 0.18), transparent 30%),
+        radial-gradient(circle at 90% 10%, rgba(168, 85, 247, 0.18), transparent 30%),
+        radial-gradient(circle at 50% 90%, rgba(6, 182, 212, 0.12), transparent 30%),
+        linear-gradient(135deg, #eef2ff, #faf5ff, #ecfeff);
+}
+
+
+/* HEADER POS */
+.pos-header {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #312e81 0%,
+        #4f46e5 35%,
+        #7c3aed 65%,
+        #c026d3 100%
+    );
+    border-radius: 28px;
+    padding: 32px;
+    color: white;
+    box-shadow:
+        0 20px 45px rgba(79, 70, 229, 0.30);
+}
+
+
+/* LINGKARAN DEKORASI */
+.pos-header::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: rgba(34, 211, 238, 0.18);
+    right: -80px;
+    top: -100px;
+}
+
+.pos-header::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(244, 114, 182, 0.18);
+    left: 35%;
+    bottom: -100px;
+}
+
+
+/* KARTU PRODUK */
+.pos-product-card {
+    position: relative;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.96);
+    border: 2px solid #eef2ff;
+    border-radius: 22px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.pos-product-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #7c3aed,
+        #c026d3,
+        #06b6d4
+    );
+}
+
+.pos-product-card:hover {
+    transform: translateY(-5px);
+    border-color: #a5b4fc;
+    box-shadow:
+        0 18px 35px rgba(79, 70, 229, 0.18);
+}
+
+
+/* ICON PRODUK */
+.pos-product-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #e0e7ff,
+        #f3e8ff,
+        #cffafe
+    );
+
+    font-size: 25px;
+}
+
+
+/* NAMA PRODUK */
+.pos-product-name {
+    color: #1e1b4b;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.pos-product-category {
+    color: #7c3aed;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* HARGA */
+.pos-price-box {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 16px;
+
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #f5f3ff
+    );
+}
+
+.pos-price-label {
+    color: #818cf8;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pos-price {
+    color: #4338ca;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+
+/* BUTTON TAMBAH */
+.pos-add-button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 13px;
+
+    border: none;
+    border-radius: 15px;
+
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #7c3aed,
+        #c026d3
+    );
+
+    box-shadow:
+        0 8px 18px rgba(124, 58, 237, 0.25);
+
+    transition: all 0.25s ease;
+}
+
+.pos-add-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(124, 58, 237, 0.35);
+}
+
+.pos-add-button:active {
+    transform: scale(0.97);
+}
+
+
+/* KERANJANG */
+.pos-cart {
+    background: white;
+    border-radius: 28px;
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 45px rgba(79, 70, 229, 0.18);
+}
+
+
+/* HEADER KERANJANG */
+.pos-cart-header {
+    position: relative;
+    overflow: hidden;
+
+    padding: 24px;
+
+    background: linear-gradient(
+        135deg,
+        #4338ca,
+        #6366f1,
+        #7c3aed,
+        #2563eb
+    );
+
+    color: white;
+}
+
+
+/* BADGE ITEM */
+.pos-cart-count {
+    background: #22d3ee;
+    color: #164e63;
+
+    padding: 8px 13px;
+
+    border-radius: 12px;
+
+    font-size: 12px;
+    font-weight: 900;
+
+    box-shadow:
+        0 5px 15px rgba(34, 211, 238, 0.35);
+}
+
+
+/* ITEM CART */
+.pos-cart-item {
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #faf5ff
+    );
+
+    border: 1px solid #e0e7ff;
+
+    border-radius: 17px;
+
+    padding: 15px;
+
+    margin-bottom: 10px;
+
+    transition: all 0.25s ease;
+}
+
+.pos-cart-item:hover {
+    transform: translateX(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(99, 102, 241, 0.12);
+}
+
+
+/* TOTAL */
+.pos-total {
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #f5f3ff,
+        #ecfeff
+    );
+
+    border-radius: 18px;
+
+    padding: 17px;
+}
+
+.pos-total-label {
+    color: #6b7280;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.pos-total-price {
+    color: #4338ca;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+
+/* INPUT BAYAR */
+.pos-payment-input {
+    width: 100%;
+
+    border: 2px solid #e0e7ff;
+
+    border-radius: 16px;
+
+    padding: 14px 16px 14px 48px;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    outline: none;
+
+    transition: all 0.2s ease;
+}
+
+.pos-payment-input:focus {
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+
+/* KEMBALIAN */
+.pos-change {
+    background: linear-gradient(
+        135deg,
+        #ecfdf5,
+        #cffafe
+    );
+
+    border: 1px solid #a7f3d0;
+
+    border-radius: 18px;
+
+    padding: 16px;
+}
+
+.pos-change-price {
+    color: #059669;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+
+/* CHECKOUT */
+.pos-checkout {
+    width: 100%;
+
+    margin-top: 15px;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 17px;
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 900;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        90deg,
+        #10b981,
+        #059669,
+        #0d9488
+    );
+
+    box-shadow:
+        0 10px 25px rgba(16, 185, 129, 0.25);
+
+    transition: all 0.25s ease;
+}
+
+.pos-checkout:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 15px 30px rgba(16, 185, 129, 0.35);
+}
+
+
+/* SEARCH */
+.pos-search {
+    width: 100%;
+
+    border: 2px solid #e0e7ff;
+
+    background: white;
+
+    border-radius: 17px;
+
+    padding: 15px 20px 15px 50px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: all 0.25s ease;
+}
+
+.pos-search:focus {
+    border-color: #6366f1;
+
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.10);
+}
+
+
+/* STOK */
+.pos-stock-high {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+
+    padding: 6px 11px;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.pos-stock-medium {
+    background: #fef3c7;
+    color: #b45309;
+    border: 1px solid #fde68a;
+
+    padding: 6px 11px;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.pos-stock-low {
+    background: #ffe4e6;
+    color: #be123c;
+    border: 1px solid #fecdd3;
+
+    padding: 6px 11px;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 900;
+}
+
+
+/* EMPTY CART */
+.pos-empty {
+    text-align: center;
+
+    padding: 50px 20px;
+
+    color: #3561ad;
+}
+
+.pos-empty-icon {
+    width: 90px;
+    height: 90px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 42px;
+
+    background: linear-gradient(
+        135deg,
+        #2b53d6,
+        #8134d3,
+        #53d5e0
+    );
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .pos-header {
+        padding: 24px;
+        border-radius: 22px;
+    }
+
+    .pos-product-card {
+        border-radius: 18px;
+    }
+
+    .pos-cart {
+        border-radius: 22px;
+    }
+
+}
+
+@import "tailwindcss";
+
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+@source "../../storage/framework/views/*.php";
+@source "../**/*.blade.php";
+@source "../**/*.js";
