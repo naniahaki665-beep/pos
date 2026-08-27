@@ -2,7 +2,7 @@
 
 ## Deskripsi
 
-Project ini dibuat menggunakan Laravel 13 sebagai latihan setup project pada Modul 1.
+Project ini dibuat menggunakan Laravel sebagai latihan setup project pada Modul.
 
 ## Struktur Folder Laravel
 
@@ -44,7 +44,7 @@ Berisi file konfigurasi Laravel.
 
 ## Teknologi
 
-- Laravel 13
+- Laravel
 - PHP
 - MySQL
 - Composer
@@ -79,7 +79,7 @@ Project ini menggunakan automated testing untuk memastikan fitur berjalan sesuai
   Catatan: Berhasil dijalankan dengan pesan `Blade templates cached successfully.`
 
 - [x] Folder `storage` dan `bootstrap/cache` memiliki izin tulis yang benar.
-  Catatan: Kedua folder sudah diverifikasi dan dapat ditulis pada environment lokal.
+  Catatan: Kedua folder sudah diverifikasi dan dapat ditulis pada environment.
 
 - [x] Password akun default sudah diganti.
   Catatan: Password akun Administrator dan Kasir sudah berhasil diganti.
@@ -87,8 +87,8 @@ Project ini menggunakan automated testing untuk memastikan fitur berjalan sesuai
 - [x] Backup database sudah dipersiapkan.
   Catatan: Backup database manual sudah dipersiapkan sebelum aplikasi digunakan secara live.
 
-- [ ] HTTPS aktif jika aplikasi di-deploy ke domain publik.
-  Catatan: Belum diterapkan karena project masih berjalan pada environment lokal Laragon. HTTPS akan digunakan ketika aplikasi di-deploy ke domain publik.
+- [x] HTTPS aktif jika aplikasi di-deploy ke domain publik.
+  Catatan: Sudah diterapkan menggunakan HTTPS pada domain publik `https://pos2.pklbanjar.my.id`.
 
 ## Demo Production
 
